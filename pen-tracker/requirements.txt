@@ -1,0 +1,5 @@
+numpy>=1.24
+opencv-python>=4.8
+Hershey-Fonts>=2.1
+sounddevice>=0.4      # microphone pen-down detection (optional)
+mediapipe>=0.10.14    # hand tracking backup (optional)
